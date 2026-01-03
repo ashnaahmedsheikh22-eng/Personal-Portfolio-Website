@@ -1,0 +1,247 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+}
+
+body{
+    background-image: url("hn.png");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 100vh;
+    opacity: 1;
+}
+header{
+    width: 100%;
+    height: 15vh;
+    display: flex;
+    align-items: center;
+}
+header button{
+    background:linear-gradient(130deg,#60519b,rgb(83, 8, 83));
+    color: lavender;
+    padding: 10px 20px 10px 20px;
+    font-size: 20px;
+    margin-left: 100px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+header a:hover{
+    color: #1c73ff;
+    text-shadow: #1B1F3B;
+
+}
+header nav{
+    padding-left: 100px;
+}
+header img{
+    width: 200px;
+    padding-left: 59px;
+}
+header nav a{
+    color:rgb(224, 224, 224) ;
+    text-decoration: none;
+    transition: 0.2s;
+    text-shadow: #1B1F3B;
+}
+header nav ul{
+    list-style: none;
+    display: flex;
+    gap: 100px;
+}
+
+main{
+    width: 100%;
+    height: 80vh;
+    gap: 0px;
+    animation: fadeinup 1s 1;
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+}
+#no{
+    background:linear-gradient(130deg,#360eff,rgb(154, 0, 154));
+    color: lavender;
+    padding: 10px 20px 10px 20px;
+    font-size: 20px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    margin: 20px 0px 0px 0px;
+}
+.image img{
+    width: 450px;
+    filter: drop-shadow(0 0 30px rgba(0,242,255,0.25));
+    padding-bottom: 20px;
+    padding-top: 100px;
+    padding-right: 50px;
+}
+.text{
+    padding: 200px 0px 0px 50px;
+}
+main h1{
+    background: linear-gradient(90deg, #620afb, #d5acff);
+    -webkit-background-clip: text;
+    font-size: 45px;
+    
+    padding-top: 10px;
+    -webkit-text-fill-color: transparent;
+    text-shadow: 0 0 15px rgba(124, 58, 237, 0.6);
+}
+main h2 {
+  font-size: 30px;
+  font-weight: 700;
+  
+padding: 0px 0px 0px 0px;
+  color: rgb(228, 228, 228);
+  text-shadow: 0 0 15px rgba(124, 58, 237, 0.6);
+}
+@keyframes fadeinup {
+    0%{
+        opacity: 0;
+        padding-top: 25px;
+    }
+    100%{
+        padding-top: 0;
+        opacity: 1;
+    }
+    
+}
+footer{
+    width: 100%;
+    height: 35vh;
+    margin-top: 25vh;
+    background-color: #1B1F3B;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+footer img{
+    width: 200px;
+}
+ footer h3{
+    color: #620afb;
+    padding-top: 20px;
+ }
+ footer ul{
+    display: flex;
+    gap: 50px;
+    list-style: none;
+    padding: 20px 0px 20px 0px ;
+    font-size: 15px;
+ }
+
+ footer a:hover{
+    color: #1c73ff;
+ }
+ footer a{
+    color: #d5acff;
+    transition: 0.2s;
+    text-decoration: none;
+ }
+
+ 
+ 
+ main button a:hover{
+    color: white;
+ }
+ main button a{
+    color: white;
+    text-decoration: none;
+ }
+
+ @media (max-width:500px) {
+    header{
+        display: flex;
+        padding-left: 0px;
+        flex-direction: column;
+        margin-bottom: 0px;
+    }
+    header nav ul{
+        gap: 10px;
+        align-items: center;
+        padding-left: 0px;
+    }
+    header nav{
+        padding-left: 0px;
+        padding-bottom: 20px;
+    }
+    header button{
+        margin-left: 0px;
+    }
+    header img{
+        padding-left: 0px;
+    }
+    body{
+        height: 220vh;
+    }
+    main{
+        display: flex;
+        flex-direction: column;
+        height: 170vh;
+        text-align: center;
+        gap: 0px;
+    }
+    main h2{
+        font-size: 20px;
+    }
+    main h1{
+        font-size: 30px;
+    }
+    .text{
+        padding-left: 0px;
+    }
+    .image img{
+        width: 70%;
+        padding-right: 0px;
+        margin: 0 auto;
+    }
+    footer ul{
+        gap: 10px;
+    }
+    footer{
+        margin-bottom: 0px;
+        
+        height: 43vh;
+    }
+ }
+
+ @media (min-width:500px) and (max-width:768px) {
+    header nav ul{
+        padding-left: 0px;
+        gap: 20px;
+    }
+    header nav{
+        padding-left: 0px;
+        
+    }
+    header button {
+        margin-left: 0px;
+    }
+    .image img{
+        width: 400px;
+        padding-right: 0px;
+    }
+    .text{
+        padding-left: 20px;
+    }
+    main {
+        height: 120vh;
+    }
+    body{
+        height: 155vh;
+    }
+    footer {
+        height: 40vh;
+    }
+    header{
+        gap: 20px;
+        padding-left: 0px;
+    }
+    header img{
+        padding-left: 20px;
+    }
+ }
+

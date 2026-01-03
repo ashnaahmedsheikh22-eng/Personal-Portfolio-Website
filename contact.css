@@ -1,0 +1,248 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+ header button a{
+    color: white;
+    text-decoration: none;
+ }
+
+ button a:hover{
+    color: white;
+ }
+header{
+    width: 100%;
+    height: 15vh;
+    display: flex;
+    align-items: center;
+}
+header button{
+    background:linear-gradient(130deg,#60519b,rgb(83, 8, 83));
+    color: lavender;
+    padding: 10px 20px 10px 20px;
+    font-size: 20px;
+    margin-left: 100px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+}
+header button a:hover{
+    color: lavender;
+}
+header a:hover{
+    color: #1c73ff;
+    text-shadow: #1B1F3B;
+
+}
+header nav{
+    padding-left: 100px;
+}
+header img{
+    width: 200px;
+    padding-left: 59px;
+}
+header nav a{
+    color:rgb(224, 224, 224) ;
+    text-decoration: none;
+    transition: 0.2s;
+    text-shadow: #1B1F3B;
+}
+header nav ul{
+    list-style: none;
+    display: flex;
+    gap: 100px;
+}
+
+
+
+footer{
+    width: 100%;
+    height: 35vh;
+    margin-top: 20vh;
+    background-color: #1B1F3B;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+footer img{
+    width: 200px;
+}
+ footer h3{
+    color: #620afb;
+    padding-top: 20px;
+ }
+ footer ul{
+    display: flex;
+    gap: 50px;
+    list-style: none;
+    padding: 20px 0px 20px 0px ;
+    font-size: 15px;
+ }
+
+ footer a:hover{
+    color: #1c73ff;
+ }
+ footer a{
+    color: #d5acff;
+    transition: 0.2s;
+    text-decoration: none;
+ }
+
+
+ body{
+    background-image: url("hn.png");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 100vh;
+    opacity: 1;
+}
+
+main{
+    height: 80vh;
+    width: 100%;
+}
+
+.page{
+    background-color: white;
+    
+    
+    
+    height: 70vh;
+    line-height: 40px;
+    border-radius: 15px;
+    
+    
+}
+.page h2{
+    font-size: 20px;
+    color: #60519b;
+    
+}
+input{
+    width: 90%;
+    font-size: 12px;
+    padding: 5px;
+    border: 2px solid gray;
+    
+}
+#hi , #bye{
+    width: 212px;
+}
+textarea{
+    width: 90%;
+    padding: 5px;
+    border: 2px solid gray;
+    
+    font-size: 12px;
+}
+.all{
+    background-color: white;
+    width: 80%;
+    gap: 10px;
+    height: 70vh;
+    margin-top: 20px;
+    padding: 30px;
+    display: grid;
+    border-radius: 15px;
+    grid-template-columns: 1fr 1fr;
+    margin: 0 auto;
+}
+.brand{
+    display: flex;
+    gap: 10px;
+}
+
+.half{
+    
+    padding: 10px 50px 10px 50px;
+    color: gray;
+}
+
+.half h1{
+    color: #60519b;
+    padding: 30px 0px 10px 0px;
+}
+.half h2{
+    padding: 10px 0px 10px 0px ;
+    color: #60519b;
+}
+.half p{
+    padding: 10px 0px 10px 0px;
+}
+
+.half img{
+    
+    padding: 20px 0px 20px 10px;
+}
+.page button{
+    width: 93%;
+    background-color: #1c73ff;
+    color: white;
+    border: none;
+    cursor: pointer;
+    padding: 10px;
+}
+@media (max-width:500px) {
+    header{
+        height: 40vh;
+        padding: 0px;
+        padding-left: 0px;
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+    header nav ul{
+        gap: 10px;
+    }
+    header nav{
+        padding-right: 0px;
+        padding-left: 0px;
+    }
+    header button{
+        margin-left: 0PX;
+    }
+    header img{
+        padding-left: 0px;
+    }
+    main{
+        height: 180vh;
+    }
+    body{
+        height: 280vh;
+    }
+    footer{
+        height: 40vh;
+    }
+    .all{
+        grid-template-columns: 1fr;
+        padding: 0px;
+        align-items: center;
+        width: 95%;
+        height: 180vh;
+        margin: 0 auto;
+    }
+    .half{
+        padding: 0px;
+        padding-left: 12px;
+        text-align: center;
+        height: 50vh;
+        width: 90%;
+        
+    }
+    .brand{
+       flex-direction: column; 
+    }
+    #hi,#bye{
+        width: 90%;
+    }
+    .page{
+        height: 100vh;
+        padding: 20px;
+    }
+    footer nav ul{
+        gap: 10px;
+    }
+    
+}
